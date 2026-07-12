@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Deployment</title>
+
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/sidebar.css">
+<link rel="stylesheet" href="../css/cards.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+<aside class="sidebar">
+
+<div class="logo">
+
+<h2>🪐 Galaxy Builders</h2>
+
+</div>
+
+<nav>
+
+    <a href="index.html">
+        🏠 Dashboard
+    </a>
+
+    <a href="hardware.html" >
+        💻 Hardware
+    </a>
+
+    <a href="models.html">
+        🤖 Models
+    </a>
+
+    <a href="deployment.html" class="active">
+        🚀 Deployment
+    </a>
+
+    <a href="chat.html">
+        💬 Chat
+    </a>
+
+   
+
+</nav>
+
+</aside>
+
+
+<main class="content">
+
+<header>
+
+    <h1>Deployment Center</h1>
+
+    <p>Review your deployment plan before launching the model.</p>
+
+</header>
+
+<!-- Selected Model -->
+
+<section class="full-width">
+
+    <div class="card">
+
+        <h2>Selected Model</h2>
+
+        <div id="selected-model-card">
+
+            Loading selected model...
+
+        </div>
+
+    </div>
+
+</section>
+
+ <section class="full-width">
+
+    <div class="card">
+
+        <h2>Deployment Status</h2>
+
+        <p id="deployment-status">
+
+            Ready to deploy.
+
+        </p>
+
+    </div>
+
+</section>
+
+<!-- ===========================
+LOCAL DEPLOYMENT
+=========================== -->
+
+<div id="local-section">
+
+    <section class="two-column">
+
+        <div class="card">
+
+            <h2>Local Runtime</h2>
+
+            <table class="deployment-table">
+
+                <tr>
+
+                    <td>Runtime</td>
+
+                    <td>Ollama</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Backend</td>
+
+                    <td>llama.cpp</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Device</td>
+
+                    <td id="local-device">
+
+                        Loading...
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Quantization</td>
+
+                    <td id="local-quant">
+
+                        Loading...
+
+                    </td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Estimated Performance</h2>
+
+            <table class="deployment-table">
+
+                <tr>
+
+                    <td>RAM Usage</td>
+
+                    <td id="local-memory"></td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Speed</td>
+
+                    <td id="local-speed"></td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Storage Required</td>
+
+                    <td id="local-storage"></td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <section class="full-width">
+
+        <div class="card">
+
+            <h2>Deployment Pipeline</h2>
+
+            <ul class="timeline">
+
+                 <li id="step1">✅ Hardware Verified</li>
+
+    <li id="step2">⏳ Download Model</li>
+
+    <li id="step3">⏳ Quantize Model</li>
+
+    <li id="step4">⏳ Launch Ollama</li>
+
+    <li id="step5">⏳ Ready to Chat</li>
+    
+            </ul>
+
+        </div>
+
+    </section>
+
+    <section class="full-width">
+
+        <div class="card center-card">
+
+            <button
+
+                class="primary-button"
+
+                id="local-deploy-button">
+
+                🚀 Start Local Deployment
+
+            </button>
+
+        </div>
+
+    </section>
+
+</div>
+
+<!-- ===========================
+AMD CLOUD
+=========================== -->
+
+<div id="cloud-section">
+
+    <section class="two-column">
+
+        <div class="card">
+
+            <h2>AMD Cloud Runtime</h2>
+
+            <table class="deployment-table">
+
+                <tr>
+
+                    <td>Runtime</td>
+
+                    <td>vLLM</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Backend</td>
+
+                    <td>ROCm</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>GPU</td>
+
+                    <td>AMD Instinct MI300X</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>GPU Memory</td>
+
+                    <td>192 GB HBM3</td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Cloud Status</h2>
+
+            <table class="deployment-table">
+
+                <tr>
+
+                    <td>Account</td>
+
+                    <td>Hackathon Demo</td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Status</td>
+
+                    <td>
+
+                        🟢 Connected
+
+                    </td>
+
+                </tr>
+
+                <tr>
+
+                    <td>Region</td>
+
+                    <td>US East</td>
+
+                </tr>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <section class="full-width">
+
+        <div class="card">
+
+            <h2>Deployment Pipeline</h2>
+
+            <ul class="timeline">
+
+    <li id="cloud-step1">⏳ Authenticate AMD Cloud</li>
+
+    <li id="cloud-step2">⏳ Reserve MI300X GPU</li>
+
+    <li id="cloud-step3">⏳ Prepare Container</li>
+
+    <li id="cloud-step4">⏳ Connect to Jupyter</li>
+
+    <li id="cloud-step5">⏳ Open Notebook</li>
+
+</ul>
+
+        </div>
+
+    </section>
+
+   
+
+<section class="full-width">
+
+    <div class="card center-card">
+
+        <button
+            class="primary-button"
+            id="cloud-deploy-button">
+
+            ☁ Start AMD Cloud Deployment
+
+        </button>
+
+    </div>
+
+</section>
+
+</div>
+</main>
+
+
+
+</div>
+<script src="../js/compatibility.js"></script>
+
+<script src="../js/modelDatabase.js"></script>
+
+
+<script src="../js/deployment.js"></script>
+</body>
+
+</html>

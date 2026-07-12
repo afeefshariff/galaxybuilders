@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Galaxy Builders</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/sidebar.css">
+    <link rel="stylesheet" href="../css/cards.css">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>🪐 Galaxy</h2>
+            <span>Builders</span>
+
+        </div>
+
+        <nav>
+
+    <a href="index.html" class="active">
+        🏠 Dashboard
+    </a>
+
+    <a href="hardware.html">
+        💻 Hardware
+    </a>
+
+    <a href="models.html">
+        🤖 Models
+    </a>
+
+    <a href="deployment.html">
+        🚀 Deployment
+    </a>
+
+    <a href="chat.html">
+        💬 Chat
+    </a>
+
+  
+
+</nav>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="content">
+
+       <h1>Dashboard</h1>
+
+<p>Your AI deployment overview.</p>
+
+<!-- TOP STATS -->
+
+<section class="two-column">
+
+    <div class="card">
+
+        <h2>AI Readiness</h2>
+
+        <h1 id="dashboard-score">Loading...</h1>
+
+        <p id="dashboard-model">Loading...</p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Recent Activity</h2>
+
+        <div id="dashboard-activity">
+
+            <p>✅ Application Started</p>
+
+            <p>✅ Waiting for Hardware Scan</p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- SECOND ROW -->
+
+<section class="two-column">
+
+    <div class="card">
+
+        <h2>Deployment Status</h2>
+
+        <table class="deployment-table">
+
+            <tr>
+
+                <td>Status</td>
+
+                <td id="dashboard-status">Loading...</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Device</td>
+
+                <td id="dashboard-device">Loading...</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Quantization</td>
+
+                <td id="dashboard-quant">Loading...</td>
+
+            </tr>
+
+        </table>
+
+    </div>
+
+    <div class="card">
+
+        <h2>System Summary</h2>
+
+        <table class="deployment-table">
+
+            <tr>
+
+                <td>Operating System</td>
+
+                <td id="dashboard-os">Loading...</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Storage</td>
+
+                <td id="dashboard-storage">Loading...</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Free Space</td>
+
+                <td id="dashboard-free-storage">Loading...</td>
+
+            </tr>
+
+        </table>
+
+    </div>
+
+</section>
+
+<!-- QUICK ACTIONS -->
+
+<section class="full-width">
+
+    <div class="card">
+
+        <h2>Next Action</h2>
+
+<button class="primary-button"
+onclick="location.href='hardware.html'">
+
+Analyze Hardware →
+
+</button>
+
+    </div>
+
+</section>
+
+<!-- RECENT ACTIVITY -->
+
+
+
+    </main>
+
+</div>
+<script src="../js/compatibility.js"></script>
+
+<script src="../js/modelDatabase.js"></script>
+
+<script src="../js/deploymentAdvisor.js"></script>
+
+<script src="../js/dashboard.js"></script>
+</body>
+
+</html>

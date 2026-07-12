@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Galaxy Builders - AI Chat</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/sidebar.css">
+    <link rel="stylesheet" href="../css/chat.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>🪐 Galaxy</h2>
+
+            <span>Builders</span>
+
+        </div>
+
+        <nav>
+
+            <a href="index.html">
+                🏠 Dashboard
+            </a>
+
+            <a href="hardware.html">
+                💻 Hardware
+            </a>
+
+            <a href="models.html">
+                🤖 Models
+            </a>
+
+            <a href="deployment.html">
+                🚀 Deployment
+            </a>
+
+            <a class="active">
+                💬 Chat
+            </a>
+
+            
+
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="content">
+
+        <header>
+
+            <div>
+
+                <h1>AI Chat</h1>
+
+                <p id="deployment-label">
+
+                    Initializing...
+
+                </p>
+
+            </div>
+
+        </header>
+
+        <section class="chat-layout">
+
+            <!-- Left Chat Panel -->
+
+            <div class="chat-container">
+
+                <div id="chat-messages">
+
+                    <div class="message ai">
+
+                        <div class="message-header">
+
+                            🤖 Galaxy Builders
+
+                        </div>
+
+                        <div class="message-body">
+
+                            Welcome!
+
+                            <br><br>
+
+                            Your deployment completed successfully.
+
+                            <br><br>
+
+                            Start chatting with your selected model.
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="chat-input">
+
+                    <textarea
+
+                        id="user-input"
+
+                        placeholder="Ask anything..."
+
+                    ></textarea>
+
+                    <button id="send-button">
+
+                        ➜
+
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- Right Sidebar -->
+
+            <div class="chat-sidebar">
+
+                <div class="card">
+
+                    <h3>Deployment</h3>
+
+                    <p id="deployment-mode">
+
+                        Loading...
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Model</h3>
+
+                    <p id="chat-model-name">
+
+                        Loading...
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Developer</h3>
+
+                    <p id="chat-model-dev">
+
+                        Loading...
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Parameters</h3>
+
+                    <p id="chat-model-params">
+
+                        Loading...
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Runtime</h3>
+
+                    <p id="chat-runtime">
+
+                        Loading...
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>Context Length</h3>
+
+                    <p id="chat-context">
+
+                        Loading...
+
+                    </p>
+
+                </div>
+
+                <div class="card">
+
+                    <h3>License</h3>
+
+                    <p id="chat-license">
+
+                        Loading...
+
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../js/chat.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,145 @@
+.dashboard{
+    padding:40px;
+    display:flex;
+    flex-direction:column;
+    gap:30px;
+    overflow-y:auto;
+}
+
+/* ========================= */
+/* Top Hardware Cards */
+/* ========================= */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:#1e293b;
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:20px;
+    padding:28px;
+    transition:0.3s ease;
+}
+
+.card:hover{
+    transform:translateY(-6px);
+    border-color:#3b82f6;
+    box-shadow:0 20px 40px rgba(0,0,0,.25);
+}
+
+.card h3{
+    color:#94a3b8;
+    font-size:18px;
+}
+
+.card h1{
+    margin:20px 0;
+    font-size:48px;
+}
+
+.card span{
+    color:#64748b;
+}
+
+/* ========================= */
+/* Bottom Panels */
+/* ========================= */
+
+.bottom-panels{
+
+    display:grid;
+
+    grid-template-columns:2fr 1fr;
+
+    gap:25px;
+
+    width:100%;
+
+}
+
+.panel{
+
+    background:#1e293b;
+
+    border-radius:20px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    padding:28px;
+
+}
+
+.panel h2{
+
+    margin-bottom:25px;
+
+    font-size:24px;
+
+}
+
+/* ========================= */
+/* Queue */
+/* ========================= */
+
+.queue-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 0;
+
+    border-bottom:1px solid rgba(255,255,255,.06);
+
+}
+
+.queue-item:last-child{
+
+    border:none;
+
+}
+
+.queue-item span:last-child{
+
+    color:#fbbf24;
+
+    font-weight:600;
+
+}
+
+/* ========================= */
+/* Activity */
+/* ========================= */
+
+.activity{
+
+    padding:14px 18px;
+
+    margin-bottom:14px;
+
+    border-radius:12px;
+
+    font-weight:500;
+
+}
+
+.success{
+
+    background:#064e3b;
+
+    color:#6ee7b7;
+
+}
+
+.pending{
+
+    background:#78350f;
+
+    color:#fcd34d;
+
+}

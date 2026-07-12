@@ -1,0 +1,493 @@
+/* ==========================================================
+   CHAT PAGE
+========================================================== */
+
+.chat-layout{
+
+    display:grid;
+
+    grid-template-columns:3fr 1fr;
+
+    gap:24px;
+
+    height:calc(100vh - 120px);
+
+    overflow:hidden;
+
+}
+
+/* ==========================================================
+   CHAT CONTAINER
+========================================================== */
+
+.chat-container{
+
+    display:flex;
+
+    flex-direction:column;
+
+    height:calc(100vh - 120px);
+
+    background:#151b2d;
+
+    border:1px solid #29344d;
+
+    border-radius:18px;
+
+    overflow:hidden;
+
+}
+
+/* ==========================================================
+   CHAT AREA
+========================================================== */
+
+#chat-messages{
+
+    flex:1;
+
+    overflow-y:auto;
+
+    padding:30px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+/* ==========================================================
+   MESSAGE BUBBLES
+========================================================== */
+
+.message{
+
+    max-width:80%;
+
+    padding:18px;
+
+    border-radius:16px;
+
+    animation:fadeIn .25s ease;
+
+}
+
+.message-header{
+
+    font-weight:700;
+
+    margin-bottom:10px;
+
+}
+
+.message-body{
+
+    line-height:1.6;
+
+    color:#d9e4ff;
+
+}
+
+.ai{
+
+    align-self:flex-start;
+
+    background:#1d2741;
+
+    border-left:4px solid #3b82f6;
+
+}
+
+.user{
+
+    align-self:flex-end;
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+.user .message-body{
+
+    color:white;
+
+}
+
+/* ==========================================================
+   INPUT AREA
+========================================================== */
+
+.chat-input{
+
+    flex-shrink:0;
+
+    display:flex;
+
+    align-items:flex-end;
+
+    gap:15px;
+
+    padding:18px 22px;
+
+    background:#101726;
+
+    border-top:1px solid #29344d;
+
+}
+
+#user-input{
+
+    flex:1;
+
+    min-height:65px;
+
+    max-height:180px;
+
+    resize:none;
+
+    padding:16px;
+
+    border-radius:14px;
+
+    border:1px solid #364764;
+
+    background:#182238;
+
+    color:white;
+
+    font-size:15px;
+
+    outline:none;
+
+    transition:.25s;
+
+}
+
+#user-input:focus{
+
+    border-color:#3b82f6;
+
+    box-shadow:0 0 0 3px rgba(59,130,246,.2);
+
+}
+
+/* ==========================================================
+   SEND BUTTON
+========================================================== */
+
+#send-button{
+
+    width:65px;
+
+    height:65px;
+
+    border:none;
+
+    border-radius:16px;
+
+    cursor:pointer;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+    color:white;
+
+    background:linear-gradient(135deg,#2563eb,#3b82f6);
+
+    transition:.25s;
+
+}
+
+#send-button:hover{
+
+    transform:translateY(-2px);
+
+    box-shadow:0 10px 25px rgba(37,99,235,.35);
+
+}
+
+/* ==========================================================
+   SIDEBAR
+========================================================== */
+
+.chat-sidebar{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:18px;
+
+}
+
+.chat-sidebar .card{
+
+    background:#151b2d;
+
+    border:1px solid #29344d;
+
+    border-radius:16px;
+
+    padding:18px;
+
+    transition:.25s;
+
+}
+
+.chat-sidebar .card:hover{
+
+    transform:translateY(-2px);
+
+    border-color:#3b82f6;
+
+}
+
+.chat-sidebar h3{
+
+    margin-bottom:12px;
+
+    color:#8fb7ff;
+
+    font-size:15px;
+
+}
+
+.chat-sidebar p{
+
+    color:white;
+
+    font-size:15px;
+
+    word-break:break-word;
+
+}
+
+/* ==========================================================
+   DEPLOYMENT LABEL
+========================================================== */
+
+#deployment-label{
+
+    color:#7dd3fc;
+
+    margin-top:8px;
+
+}
+
+/* ==========================================================
+   SCROLLBAR
+========================================================== */
+
+#chat-messages::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+#chat-messages::-webkit-scrollbar-thumb{
+
+    background:#344767;
+
+    border-radius:20px;
+
+}
+
+/* ==========================================================
+   ANIMATION
+========================================================== */
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(10px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+@media(max-width:1100px){
+
+    .chat-layout{
+
+        grid-template-columns:1fr;
+
+        height:auto;
+
+    }
+
+    .chat-sidebar{
+
+        display:grid;
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:700px){
+
+    .chat-sidebar{
+
+        grid-template-columns:1fr;
+
+    }
+
+   .message{
+
+    width:100%;
+
+    padding:18px;
+
+    border-radius:16px;
+
+    box-sizing:border-box;
+
+}
+
+
+.ai{
+
+    align-self:stretch;
+
+    border-left:4px solid #3b82f6;
+
+    background:#1d2741;
+
+}
+
+.user{
+
+    align-self:stretch;
+
+    margin-left:120px;
+
+    background:#2563eb;
+
+    color:white;
+
+}
+
+
+}
+
+.thinking {
+
+    color:#888;
+
+    font-style:italic;
+
+    animation:pulse 1s infinite;
+
+}
+
+@keyframes pulse{
+
+    0%{
+
+        opacity:0.4;
+
+    }
+
+    50%{
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        opacity:0.4;
+
+    }
+
+}
+
+/* ==========================================
+   Galaxy AI Thinking Indicator
+========================================== */
+
+.thinking-container{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:10px;
+
+    padding:6px 0;
+
+}
+
+.thinking-dot{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+    background:#3b82f6;
+
+    animation:pulseDot 1.2s infinite ease-in-out;
+
+    box-shadow:0 0 10px rgba(59,130,246,.6);
+
+}
+
+.thinking-text{
+
+    color:#8b949e;
+
+    font-size:15px;
+
+    font-style:italic;
+
+}
+
+@keyframes pulseDot{
+
+    0%{
+
+        transform:scale(.8);
+
+        opacity:.4;
+
+    }
+
+    50%{
+
+        transform:scale(1.4);
+
+        opacity:1;
+
+    }
+
+    100%{
+
+        transform:scale(.8);
+
+        opacity:.4;
+
+    }
+
+}

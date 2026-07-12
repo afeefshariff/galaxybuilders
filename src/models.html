@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Models</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/sidebar.css">
+    <link rel="stylesheet" href="../css/cards.css">
+    <link rel="stylesheet" href="../css/models.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- Sidebar -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>🪐 Galaxy Builders</h2>
+
+        </div>
+
+        <nav>
+
+            <a href="index.html">🏠 Dashboard</a>
+
+            <a href="hardware.html">💻 Hardware</a>
+
+            <a class="active">🤖 Models</a>
+
+            <a href="deployment.html">🚀 Deployment</a>
+
+            <a href="chat.html">💬 Chat</a>
+
+            
+
+        </nav>
+
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="content">
+
+        <h1>Model Selection</h1>
+
+        <p>
+            Choose the best AI model for your hardware and workflow.
+        </p>
+
+        <!-- FILTERS -->
+
+        <section class="full-width">
+
+    <div class="card">
+
+        <h2>Choose Your AI Configuration</h2>
+
+        <div class="filter-row">
+
+            <!-- Use Case -->
+
+            <select id="usecase-select">
+
+    <option value="All">All Models</option>
+
+    <option value="General Chat">General Chat</option>
+
+    <option value="Programming">Programming</option>
+
+    <option value="Coding">Coding</option>
+
+    <option value="Writing">Writing</option>
+
+    <option value="Research">Research</option>
+
+    <option value="Reasoning">Reasoning</option>
+
+    <option value="Vision">Vision</option>
+
+    <option value="Education">Education</option>
+
+    <option value="Translation">Translation</option>
+
+    <option value="Business">Business</option>
+
+    <option value="Mathematics">Mathematics</option>
+
+    <option value="Embedded AI">Embedded AI</option>
+
+    <option value="Demo">Demo</option>
+
+</select>
+
+            <!-- Deployment -->
+
+            <select id="deployment-select">
+
+                <option value="local">
+
+                    Local Computer
+
+                </option>
+
+                <option value="cloud">
+
+                    Cloud GPU (AMD)
+
+                </option>
+
+            </select>
+
+            <!-- Search -->
+
+            <input
+
+                type="text"
+
+                id="model-search"
+
+                placeholder="Search models..."
+
+            >
+
+        </div>
+
+    </div>
+
+</section>
+        <!-- RECOMMENDED -->
+
+        <section class="full-width">
+
+            <h2 class="section-title">
+
+                ⭐ Recommended Models
+
+            </h2>
+
+            <div class="stats-grid" id="recommended-models">
+
+                <!-- JS inserts cards here -->
+
+            </div>
+
+        </section>
+
+        <!-- ALL MODELS -->
+
+        <section class="full-width">
+
+            <h2 class="section-title">
+
+                Compatible Models
+
+            </h2>
+
+            <div class="stats-grid" id="all-models">
+
+                <!-- JS inserts cards here -->
+
+            </div>
+
+        </section>
+
+        <!-- SELECTED MODEL -->
+
+        <section class="full-width">
+
+            <div class="card">
+
+                <h2>Selected Model</h2>
+
+                <div id="selected-model">
+
+                    No model selected.
+
+                </div>
+
+                <br>
+
+                <button
+                    class="primary-button"
+                    id="continue-button"
+                    disabled>
+
+                    Continue to Deployment →
+
+                </button>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="../js/modelDatabase.js"></script>
+<script src="../js/recommendationEngine.js"></script>
+<script src="../js/models.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<meta charset="UTF-8">
+
+<title>Hardware</title>
+
+<link rel="stylesheet" href="../css/style.css">
+<link rel="stylesheet" href="../css/sidebar.css">
+<link rel="stylesheet" href="../css/cards.css">
+
+</head>
+
+<body>
+
+<div class="app">
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <h2>🪐 Galaxy Builders</h2>
+
+        </div>
+
+        <nav>
+
+    <a href="index.html">
+        🏠 Dashboard
+    </a>
+
+    <a href="hardware.html" class="active">
+        💻 Hardware
+    </a>
+
+    <a href="models.html">
+        🤖 Models
+    </a>
+
+    <a href="deployment.html">
+        🚀 Deployment
+    </a>
+
+    <a href="chat.html">
+        💬 Chat
+    </a>
+
+  
+
+</nav>
+
+    </aside>
+
+    <main class="content">
+
+        <h1>Hardware Analyzer</h1>
+
+<p>Analyze your PC for AI Deployment</p>
+
+<!-- TOP GRID -->
+
+<section class="stats-grid">
+
+    <div class="card">
+        <h3>CPU</h3>
+        <h2 id="cpu-name">Loading...</h2>
+        <p id="cpu-cores">Loading...</p>
+    </div>
+
+    <div class="card">
+        <h3>GPU</h3>
+        <h2 id="gpu-name">Loading...</h2>
+        <p>Graphics Adapter</p>
+    </div>
+
+    <div class="card">
+        <h3>Memory</h3>
+        <h2 id="ram-total">Loading...</h2>
+        <p>Installed RAM</p>
+    </div>
+
+    <div class="card">
+
+    <h3>Internal Storage</h3>
+
+    <h2 id="storage-total">Loading...</h2>
+
+    <p id="storage-free">Loading...</p>
+
+</div>
+
+</section>
+
+<!-- SECOND ROW -->
+
+<section class="two-column">
+
+    <div class="card">
+
+        <h2>AI Readiness Score</h2>
+
+        <h1 id="ai-score">Loading...</h1>
+
+        <p id="ai-summary">
+
+            Analyzing hardware...
+
+        </p>
+
+    </div>
+
+    <div class="card">
+
+        <h2>Recommended Models</h2>
+
+        <div id="recommendation-list">
+
+            Loading...
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- DEPLOYMENT -->
+
+
+
+<!-- ANALYSIS -->
+
+<section class="full-width">
+
+    <div class="card">
+
+        <h2>Analysis</h2>
+
+        <div id="analysis-reason">
+
+            Waiting for analysis...
+
+        </div>
+
+    </div>
+
+</section>
+<section class="full-width">
+
+    <div class="card">
+
+        <h2>Next Action</h2>
+
+        <p>
+
+            Your hardware analysis is complete.
+            The next step is to choose the best AI model for your workload.
+
+        </p>
+
+        <br>
+
+        <button class="primary-button"
+                onclick="location.href='models.html'">
+
+            Choose AI Model →
+
+        </button>
+
+    </div>
+
+</section>
+    </main>
+
+</div>
+<script src="../js/compatibility.js"></script>
+<script src="../js/modelDatabase.js"></script>
+<script src="../js/deploymentAdvisor.js"></script>
+<script src="../js/hardware.js"></script>
+
+
+</body>
+
+</html>
